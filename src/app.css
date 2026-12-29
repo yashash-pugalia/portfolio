@@ -31,6 +31,10 @@
     /* Kami: default control radius ~8pt */
     @apply bg-primary text-primary-content ring-primary inline-flex items-center justify-center gap-1.5 rounded-lg px-3 py-2 text-sm font-medium ring-1 transition-opacity hover:opacity-95;
   }
+
+  .ui-btn-ghost {
+    @apply hover:text-base-content inline-flex items-center rounded-lg px-1.5 py-1 transition-colors hover:bg-white hover:no-underline;
+  }
 }
 
 @layer base {

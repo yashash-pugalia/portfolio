@@ -115,7 +115,7 @@
           {@const active = isNavActive(item.href, pathname)}
           <a
             href={item.href}
-            class="hover:text-base-content inline-flex items-center rounded-lg px-1.5 py-1 transition-colors hover:bg-white hover:no-underline {active
+            class="ui-btn-ghost {active
               ? 'text-base-content bg-white no-underline'
               : ''}"
           >
@@ -131,10 +131,10 @@
   </div>
 
   <footer
-    class="border-base-300 -mx-4 mt-12 flex flex-wrap items-center gap-4 border-t px-4 py-4 sm:py-8"
+    class="not-prose border-base-300 text-base-content/90 -mx-4 mt-12 flex flex-wrap items-center gap-4 border-t px-4 py-4 text-sm sm:py-8"
   >
     {#each socials as c}
-      <a href={c.link} target="_blank" class="flex items-center gap-1">
+      <a href={c.link} target="_blank" class="ui-btn-ghost gap-1">
         <iconify-icon icon={c.icon}></iconify-icon>
         {c.name}
       </a>
