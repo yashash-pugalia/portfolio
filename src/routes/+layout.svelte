@@ -96,29 +96,23 @@
       </h1>
 
       <a
-        class="ui-btn-primary shrink-0 justify-self-end sm:col-start-3 sm:row-start-1"
+        class="btn btn-primary shrink-0 justify-self-end sm:col-start-3 sm:row-start-1"
         target="_blank"
         rel="noreferrer"
         href="https://drive.google.com/file/d/1rEI0fqz-LcTZS0YQD2azX91sZFjTpPKs/view?usp=sharing"
         aria-label="Open resume (PDF)"
       >
-        <iconify-icon icon="material-symbols:download-rounded" class="text-base"
-        ></iconify-icon>
+        <iconify-icon icon="material-symbols:download-rounded"></iconify-icon>
         Resume
       </a>
 
       <nav
-        class="col-span-2 row-start-2 flex flex-wrap items-center gap-y-1 sm:col-span-1 sm:col-start-2 sm:row-start-1 sm:justify-end"
+        class="col-span-2 row-start-2 flex flex-wrap items-center gap-1 sm:col-span-1 sm:col-start-2 sm:row-start-1 sm:justify-end"
         aria-label="Site"
       >
         {#each navLinks as item (item.href)}
           {@const active = isNavActive(item.href, pathname)}
-          <a
-            href={item.href}
-            class="ui-btn-ghost {active
-              ? 'text-base-content bg-white no-underline'
-              : ''}"
-          >
+          <a href={item.href} class={["btn btn-ghost", active && "btn-active"]}>
             {item.label}
           </a>
         {/each}
@@ -131,10 +125,10 @@
   </div>
 
   <footer
-    class="not-prose border-base-300 -mx-4 mt-12 flex flex-wrap items-center border-t px-4 py-4 sm:py-8"
+    class="not-prose border-base-300 -mx-4 mt-12 flex flex-wrap items-center gap-1 border-t px-4 py-4 sm:py-8"
   >
     {#each socials as c}
-      <a href={c.link} target="_blank" class="ui-btn-ghost">
+      <a href={c.link} target="_blank" class="btn btn-ghost">
         <iconify-icon icon={c.icon}></iconify-icon>
         {c.name}
       </a>
