@@ -33,7 +33,7 @@
   }
 
   .ui-btn-ghost {
-    @apply text-base-content/90 hover:text-base-content inline-flex items-center gap-1 rounded-lg px-1.5 py-1 text-sm transition-colors hover:bg-white hover:no-underline;
+    @apply text-base-content/90 hover:text-base-content inline-flex items-center gap-1 rounded-lg px-1.5 py-1 transition-colors hover:bg-white hover:no-underline;
   }
 }
 
