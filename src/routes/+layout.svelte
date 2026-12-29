@@ -108,7 +108,7 @@
       </a>
 
       <nav
-        class="text-base-content/90 col-span-2 row-start-2 flex flex-wrap items-center gap-y-1 text-sm sm:col-span-1 sm:col-start-2 sm:row-start-1 sm:justify-end"
+        class="col-span-2 row-start-2 flex flex-wrap items-center gap-y-1 sm:col-span-1 sm:col-start-2 sm:row-start-1 sm:justify-end"
         aria-label="Site"
       >
         {#each navLinks as item (item.href)}
@@ -131,7 +131,7 @@
   </div>
 
   <footer
-    class="not-prose border-base-300 text-base-content/90 -mx-4 mt-12 flex flex-wrap items-center border-t px-4 py-4 text-sm sm:py-8"
+    class="not-prose border-base-300 -mx-4 mt-12 flex flex-wrap items-center border-t px-4 py-4 sm:py-8"
   >
     {#each socials as c}
       <a href={c.link} target="_blank" class="ui-btn-ghost">
