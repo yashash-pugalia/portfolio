@@ -29,7 +29,7 @@
 @layer components {
   .btn {
     /* Kami: default control radius ~8pt */
-    @apply inline-flex items-center justify-center gap-1.5 rounded-lg px-2 py-1 transition-colors;
+    @apply inline-flex h-8 items-center justify-center gap-1.5 rounded-lg px-2 transition-colors;
   }
 
   .btn-primary {
