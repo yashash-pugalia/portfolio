@@ -131,10 +131,10 @@
   </div>
 
   <footer
-    class="not-prose border-base-300 text-base-content/90 -mx-4 mt-12 flex flex-wrap items-center gap-4 border-t px-4 py-4 text-sm sm:py-8"
+    class="not-prose border-base-300 text-base-content/90 -mx-4 mt-12 flex flex-wrap items-center border-t px-4 py-4 text-sm sm:py-8"
   >
     {#each socials as c}
-      <a href={c.link} target="_blank" class="ui-btn-ghost gap-1">
+      <a href={c.link} target="_blank" class="ui-btn-ghost">
         <iconify-icon icon={c.icon}></iconify-icon>
         {c.name}
       </a>
