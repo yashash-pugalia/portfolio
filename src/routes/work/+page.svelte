@@ -26,7 +26,7 @@
   <div class="mt-6 flex flex-col gap-5">
     {#each items as item (item.id)}
       <article
-        class="group bg-base-200 ring-base-300 hover:ring-primary/20 relative cursor-pointer rounded-2xl p-5 ring-1 transition-[box-shadow] sm:p-6"
+        class="group bg-base-200 ring-base-300 hover:ring-primary/20 relative cursor-pointer rounded-2xl p-5 ring-1 transition-[box-shadow] md:p-6"
       >
         <div class={cardProse} inert>
           <WorkHeader work={item} heading="h4" />
@@ -34,7 +34,7 @@
         <iconify-icon
           icon="lucide:arrow-up-right"
           aria-hidden="true"
-          class="text-primary pointer-events-none absolute top-4 right-4 text-lg opacity-0 transition group-focus-within:opacity-100 group-hover:opacity-100 sm:top-5 sm:right-5"
+          class="text-primary pointer-events-none absolute top-4 right-4 text-lg opacity-0 transition group-focus-within:opacity-100 group-hover:opacity-100 md:top-5 md:right-5"
         ></iconify-icon>
         <a
           href="/work/{item.id}"

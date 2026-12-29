@@ -27,9 +27,21 @@
 }
 
 @layer components {
-  .ui-btn-primary {
+  .btn {
     /* Kami: default control radius ~8pt */
-    @apply bg-primary text-primary-content ring-primary inline-flex items-center justify-center gap-1.5 rounded-lg px-3 py-2 text-sm font-medium ring-1 transition-opacity hover:opacity-95;
+    @apply inline-flex h-8 items-center justify-center gap-1.5 rounded-lg px-2 transition-colors;
+  }
+
+  .btn-primary {
+    @apply bg-primary text-primary-content hover:bg-primary/90;
+  }
+
+  .btn-ghost {
+    @apply hover:bg-white;
+
+    &.btn-active {
+      @apply bg-white;
+    }
   }
 }
 
