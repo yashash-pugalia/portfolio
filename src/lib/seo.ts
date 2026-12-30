@@ -19,7 +19,7 @@ export const PAGE_META = {
   work: {
     title: "Work · Yashash Pugalia",
     description:
-      "Professional experience and personal projects — founding frontend engineer at Haast, Windows 11 Web (20M+ visits), Realm Labs, and more.",
+      "Professional experience and personal projects — former founding frontend engineer at Haast, Windows 11 Web (20M+ visits), Realm Labs, and more.",
   },
   highlights: {
     title: "Highlights · Yashash Pugalia",
@@ -95,19 +95,17 @@ export function personJsonLd(): string {
     "@context": "https://schema.org",
     "@type": "Person",
     name: "Yashash Pugalia",
+    alternateName: "Yashash",
     url: SITE_URL,
     image: `${SITE_URL}/me.webp`,
     sameAs: [
       "https://github.com/yashash-pugalia",
-      "https://twitter.com/yashash_pugalia",
+      "https://x.com/yashash_pugalia",
       "https://www.linkedin.com/in/yashash-pugalia",
+      "https://www.instagram.com/yashash_pugalia/",
+      "https://www.youtube.com/@yashashpugalia",
     ],
     jobTitle: "Software Engineer",
-    worksFor: {
-      "@type": "Organization",
-      name: "Haast",
-      url: "https://www.haast.io/",
-    },
     alumniOf: {
       "@type": "EducationalOrganization",
       name: "Bennett University",
@@ -130,7 +128,8 @@ export function websiteJsonLd(): string {
   return JSON.stringify({
     "@context": "https://schema.org",
     "@type": "WebSite",
-    name: "Yashash Pugalia Portfolio",
+    name: "Yashash Pugalia",
+    alternateName: "Yashash",
     url: `${SITE_URL}/`,
     description: DEFAULT_DESCRIPTION,
     author: {

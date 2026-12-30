@@ -71,7 +71,7 @@ export function generateLlmsTxt(): string {
     "",
     `> ${SITE_SUMMARY}`,
     "",
-    "Portfolio for Yashash Pugalia — founding frontend engineer at Haast, creator of Windows 11 Web (20M+ visits, #1 on Hacker News). Focused on product experiences at the intersection of AI and the web.",
+    "Portfolio for Yashash Pugalia — former founding frontend engineer at Haast, creator of Windows 11 Web (20M+ visits, #1 on Hacker News). Focused on product experiences at the intersection of AI and the web.",
     "",
     "## Pages",
     "",

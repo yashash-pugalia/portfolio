@@ -13,11 +13,11 @@ export const experience: WorkItem[] = [
   {
     id: "haast",
     title: "Haast",
-    live: "https://www.haast.io/",
+    live: "https://haast.com",
     years: "2023 - 2026",
     location: "Sydney, Australia - Remote",
     summary:
-      "Joined as the [founding frontend engineer](https://www.linkedin.com/posts/liamking97_ai-start-ups-score-245m-funding-windfall-activity-7101717182698459136-KD0C) at Pre-Seed for a B2B AI-native marketing & legal compliance platform used by enterprises. Built and owned the majority of the frontend for the core product. Scaled through [Seed (Airtree $6M)](https://www.capitalbrief.com/article/haast-raises-6-million-to-transform-compliance-with-ai-automation-24f00fee-be78-4b0b-be61-dc0019789885/) and into [Series A (Peak XV $12M)](https://www.axios.com/pro/enterprise-software-deals/2026/04/09/enterprise-compliance-haast-12-m) during rapid growth (4.5x YoY revenue), now used by **Fortune 500** companies",
+      "Joined as the [founding frontend engineer](https://www.linkedin.com/posts/liamking97_ai-start-ups-score-245m-funding-windfall-activity-7101717182698459136-KD0C) at Pre-Seed for a B2B AI-native marketing & legal compliance platform used by enterprises. Built and owned the majority of the frontend for the core product. Scaled through [Seed (Airtree A$6M)](https://www.capitalbrief.com/article/haast-raises-6-million-to-transform-compliance-with-ai-automation-24f00fee-be78-4b0b-be61-dc0019789885/) and into [Series A (Peak XV $12M)](https://www.axios.com/pro/enterprise-software-deals/2026/04/09/enterprise-compliance-haast-12-m) during rapid growth (4.5x YoY revenue), now used by **Fortune 500** companies",
     details: `- Built and scaled core product systems (workflows, reviews, asset management, rule pipelines) and document workflows (PDF comparison, annotations, commenting), contributing to **80% reduction** in manual review effort and 2–3x faster time-to-market
 - Led frontend foundation: migrated and optimized build system from Rollup → Vite, reducing local dev build times from 30s to 500ms (50x faster, instant HMR); upgraded Svelte v3 → v4 (+ contributions toward v5); and introduced Tailwind + DaisyUI
 - Delivered audit-ready review and collaboration UX (annotations, commenting, workflow states) providing complete audit trails and a single source of truth for regulated enterprise approvals
