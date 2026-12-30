@@ -19,7 +19,7 @@ export const PAGE_META = {
   work: {
     title: "Work · Yashash Pugalia",
     description:
-      "Professional experience and personal projects — founding frontend engineer at Haast, Windows 11 Web (20M+ visits), Realm Labs, and more.",
+      "Professional experience and personal projects — former founding frontend engineer at Haast, Windows 11 Web (20M+ visits), Realm Labs, and more.",
   },
   highlights: {
     title: "Highlights · Yashash Pugalia",
@@ -106,11 +106,6 @@ export function personJsonLd(): string {
       "https://www.youtube.com/@yashashpugalia",
     ],
     jobTitle: "Software Engineer",
-    worksFor: {
-      "@type": "Organization",
-      name: "Haast",
-      url: "https://www.haast.io/",
-    },
     alumniOf: {
       "@type": "EducationalOrganization",
       name: "Bennett University",
