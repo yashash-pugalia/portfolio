@@ -95,12 +95,15 @@ export function personJsonLd(): string {
     "@context": "https://schema.org",
     "@type": "Person",
     name: "Yashash Pugalia",
+    alternateName: "Yashash",
     url: SITE_URL,
     image: `${SITE_URL}/me.webp`,
     sameAs: [
       "https://github.com/yashash-pugalia",
-      "https://twitter.com/yashash_pugalia",
+      "https://x.com/yashash_pugalia",
       "https://www.linkedin.com/in/yashash-pugalia",
+      "https://www.instagram.com/yashash_pugalia/",
+      "https://www.youtube.com/@yashashpugalia",
     ],
     jobTitle: "Software Engineer",
     worksFor: {
@@ -130,7 +133,8 @@ export function websiteJsonLd(): string {
   return JSON.stringify({
     "@context": "https://schema.org",
     "@type": "WebSite",
-    name: "Yashash Pugalia Portfolio",
+    name: "Yashash Pugalia",
+    alternateName: "Yashash",
     url: `${SITE_URL}/`,
     description: DEFAULT_DESCRIPTION,
     author: {
